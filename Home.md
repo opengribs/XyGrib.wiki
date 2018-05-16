@@ -1,7 +1,9 @@
 # Welcome to the XyGrib wiki!
 
 ## Help Pages
-Help pages can be found [here](https://github.com/opengribs/XyGrib/wiki/XyGrib-User-Manual). Contributors are need to assist in writing help content in any language
+Help pages can be found [here](https://github.com/opengribs/XyGrib/wiki/XyGrib-User-Manual). Contributors are need to assist in writing help content in any language.
+
+Feel free to add any user tips and usage comments in the help page. Editing is open.
 
 ## Development Road Map
 Current development road map can be found at this link
