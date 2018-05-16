@@ -1,0 +1,12 @@
+This is a very general layout of what we are planning to do. For sure things will change and may not occur in the order shown if at all.
+
+## Short term
+* Opening up of XyGrib to all Grib providers without filtering the source of the gribs. This is the opposite of zyGrib. As long as there is one single valid Grib record in the file that XyGrib can handle - it will be used.
+* Interfacing from the XyGrib client to a new "on the fly" Grib server providing all Grib version 2 files for three global models GFS, ICON & Arpege. Three wave models included are NCEP-WW3 (dropping FNMOC), GWAM & EWAM (Med & Europe).
+
+## Longer term
+* Adding several regional models to the new grib server. NAM and ICON-EU for sure and perhaps more including Harmonie, Arome & DWD-COSMO
+* Facility to interactively overlay "weather fax" type charts and sat images
+
+## Even longer term
+* Create free and open versions for Android and Ios
