@@ -7,9 +7,8 @@ Feel free to add any user tips and usage comments in the help page. Editing is o
 
 ## Development
 
-* Build Notes
+* [Build Notes](https://github.com/opengribs/XyGrib/wiki/Build-Notes)
 
 ### Road Map
 Current development road map can be found at this link
-
 
