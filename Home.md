@@ -9,7 +9,7 @@ Feel free to add any user tips and usage comments in the help page. Editing is o
 
 * [Build Notes](https://github.com/opengribs/XyGrib/wiki/Build-Notes)
 
-* Road Map
+* [Road Map](https://github.com/opengribs/XyGrib/wiki/Development-Roadmap)
 
     Current development road map can be found at this link
 
