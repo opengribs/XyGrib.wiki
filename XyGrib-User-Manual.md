@@ -14,6 +14,18 @@ Valid Ini file keys include:
 * showDarkSkin, value is one of: ```true, false```
 
 # Basic Usage
+
+## Navigating around the map
+
+* ```Click-&-Hold``` left mouse button to drag out a selection area. 
+
+    This selection area can automatically display a great-circle arc (```Menu:Earth``` -> Great circle distance).
+    Once selected, you can zoom into this area by clicking the ```selected zone zoom``` button from the toolbar.
+
+* ```Shift-Click-&-Hold``` left mouse button will let you drag out the selection area and automatically zoom into it, when you release the mouse after dragging out the selection area.
+
+* ```Control-Click-&-Hold``` left mouse button lets you pan around the map.
+
 ## Using the new GRIB download facility
 XyGrib now downloads GRIB files on the fly from a new server run by openGribs.org.
 
