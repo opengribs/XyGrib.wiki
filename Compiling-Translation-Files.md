@@ -1,6 +1,6 @@
 ## On Linux
 * In the folder of source, to update the "tr" files for translation with 'linguist', run `lupdate src/xyGrib.pro`
-* Update the translation you want with qtlinguist
+* Update the translation you want with qtlinguist and save your file
 * Use the command "Publish" from the menu "File" or run `lrelease src/xyGrib.pro`
 
 ## On Windows
