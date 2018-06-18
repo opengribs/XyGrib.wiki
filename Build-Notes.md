@@ -14,6 +14,7 @@ A temporary solution is to use the following modified files
 * src/Grib2Reader.h
 * src/Grib2Record.h
 * src/xyGrib.pro
+
 that can be found in https://github.com/dominiquehausser/XyGrib/tree/BuildOK_Ubuntu_GE1710
 (modification of adaptation done by : MennoTammens (https://github.com/MennoTammens/XyGrib/commit/eaf7c8ff15d450413d5e2e885a1039150660b671)
 
