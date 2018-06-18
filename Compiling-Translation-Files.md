@@ -1,3 +1,8 @@
+## On Linux
+* In the folder of source, to update the "tr" files for translation with 'linguist', run `lupdate src/xyGrib.pro`
+* Update the translation you want with qtlinguist
+* Use the command "Publish" from the menu "File" or run `lrelease src/xyGrib.pro`
+
 ## On Windows
 1. Open a Power Shell as administrator in the root of the XyGrib project.
 2. Run `lupdate src/xyGrib.pro` to update the "tr" files for translation with 'linguist'.
