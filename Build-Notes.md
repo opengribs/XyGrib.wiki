@@ -18,7 +18,8 @@ As a native application available on multiple platforms, XyGrib makes extensive 
 * Install
 
       cmake -DCMAKE_INSTALL_PREFIX=/wherever ..
-      (as it do not respect rules of most linux distro suggestion is : cmake -DCMAKE_INSTALL_PREFIX=/opt ..)
+      ( as it do not respect rules of most linux distro suggestion is :+1: 
+      make -DCMAKE_INSTALL_PREFIX=/opt .. )
       sudo make install
 
 ### MacOS
