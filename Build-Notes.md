@@ -3,20 +3,21 @@ As a native application available on multiple platforms, XyGrib makes extensive 
 
 
 ### Linux
+* Get the source
+git clone https://github.com/opengribs/XyGrib.git
 
-* Prerequisite installs needed on your system: build-essential g++ make libbz2-dev zlib1g-dev libproj-dev libnova-dev nettle-dev libpng16-dev libjpeg-dev libjasper-dev qtbase5-dev qt5-default
-* Download XyGrib-src.tgz and extract archive
-* Enter extracted folder and run 'make' and afterwards 'make install'
+* Build
+cd XyGrib
+mkdir build
+cd build
+cmake ..
+make
 
-Problem with lib jasper not included in recent Ubuntu (>= 17.04) and Debian (>=9.0)
-A temporary solution is to use the following modified files
-* Makefile
-* src/Grib2Reader.h
-* src/Grib2Record.h
-* src/xyGrib.pro
+* Install
 
-that can be found in https://github.com/dominiquehausser/XyGrib/tree/BuildOK_Ubuntu_GE1710
-(modification of adaptation done by : MennoTammens (https://github.com/MennoTammens/XyGrib/commit/eaf7c8ff15d450413d5e2e885a1039150660b671)
+cmake -DCMAKE_INSTALL_PREFIX=/wherever ..
+(as it do not respect rules of most linux distro suggestion is : cmake -DCMAKE_INSTALL_PREFIX=/opt ..)
+sudo make install
 
 ### MacOS
 
