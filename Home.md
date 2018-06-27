@@ -16,3 +16,5 @@ Feel free to add any user tips and usage comments in the help page. Editing is o
 ## Help
 * [User Manual](https://github.com/opengribs/XyGrib/wiki/XyGrib-User-Manual)
 
+* [FAQ](https://github.com/opengribs/XyGrib/wiki/XyGrib-FAQ)
+
