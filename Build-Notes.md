@@ -7,11 +7,11 @@ As a native application available on multiple platforms, XyGrib makes extensive 
      `git clone https://github.com/opengribs/XyGrib.git`
 
 * Build
-     `cd XyGrib`
-     `mkdir build`
-     `cd build`
-     `cmake ..`
-     `make`
+     `cd XyGrib
+     mkdir build
+     cd build
+     cmake ..
+     make`
 
 * Install
 
