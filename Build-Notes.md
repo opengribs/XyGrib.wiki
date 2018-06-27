@@ -14,16 +14,36 @@ The following libraries need to be installed first
 (If your Linux system is not one of the three below then other naming
 conventions for these packages may apply)
 
-------------------------------------------------------------------------
-Ubuntu 18.04        Fedora 28        openSUSE**
-------------------------------------------------------------------------
-- libbz2-dev        bzip2-devel      libbz2-devel
-- zlib1g-dev        zlib-devel       zlib-devel
-- libpng-dev *      libpng-devel *   libpng-devel *
-- libproj-dev       proj-devel       libproj-devel
-- libnova-dev       libnova-devel    libnova-devel
-- qtbase5-dev       qt5-devel        libqt5-qtbase-devel
--------------------------------------------------------------------------
+---------------------
+Ubuntu 18.04
+---------------------
+- libbz2-dev
+- zlib1g-dev
+- libpng-dev (1)
+- libproj-dev
+- libnova-dev
+- qtbase5-dev
+---------------------
+Fedora 28
+---------------------
+- bzip2-devel
+- zlib-devel
+- libpng-devel (1)
+- proj-devel
+- libnova-devel
+- qt5-devel
+---------------------
+openSUSE (2)
+---------------------
+- libbz2-devel
+- zlib-devel
+- libpng-devel (1)
+- libproj-devel
+- libnova-devel
+- libqt5-qtbase-devel
+---------------------
+(1) version >= 1.6 needed to build libopenjpeg
+(2) TumbleWeed
 
 * Get the source
 
