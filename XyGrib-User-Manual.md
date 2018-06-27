@@ -10,7 +10,7 @@
 
 Valid Ini file keys include:
 
-* appLanguage, value is one of: ```fr, fi, de, ru, pl, pt, es, it, nl, cz, ar, gr, e``` (default)
+* appLanguage, value is one of: ``` ar, cz, de, es, fi, fr, gr, he, it, nl, pl, pt, ru, e``` (default)
 * showDarkSkin, value is one of: ```true, false```
 
 # Basic Usage
