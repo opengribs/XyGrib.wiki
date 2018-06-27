@@ -4,20 +4,22 @@ As a native application available on multiple platforms, XyGrib makes extensive 
 
 ### Linux
 * Get the source
-     `git clone https://github.com/opengribs/XyGrib.git`
+
+      git clone https://github.com/opengribs/XyGrib.git
 
 * Build
-     `cd XyGrib
-     mkdir build
-     cd build
-     cmake ..
-     make`
+
+      cd XyGrib
+      mkdir build
+      cd build
+      cmake ..
+      make
 
 * Install
 
-    ` cmake -DCMAKE_INSTALL_PREFIX=/wherever ..`
-     (as it do not respect rules of most linux distro suggestion is : cmake -DCMAKE_INSTALL_PREFIX=/opt ..)
-     `sudo make install`
+      cmake -DCMAKE_INSTALL_PREFIX=/wherever ..
+      (as it do not respect rules of most linux distro suggestion is : cmake -DCMAKE_INSTALL_PREFIX=/opt ..)
+      sudo make install
 
 ### MacOS
 
