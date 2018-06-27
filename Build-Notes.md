@@ -43,6 +43,7 @@ openSUSE (2)
 - libqt5-qtbase-devel
 ---------------------
 (1) version >= 1.6 needed to build libopenjpeg
+
 (2) TumbleWeed
 
 * Get the source
