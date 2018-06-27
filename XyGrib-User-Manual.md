@@ -37,9 +37,9 @@ It is possible to set either to "None" if only atmospheric or only wave data is 
 **ICON** - DWD-ICON-GLOBAL model - Resolution: 0.25 deg - Cycles: 00, 12 UTC - Days: 1-8  
 **Arpege** - MeteoFrance-Arpege model - Resolution: 0.5 deg - Cycles: 00, 12 UTC - Days: 1-4
 ### Wave Models
-**WW3** - NOAA-WW3 model - Resolution: 0.5 deg - Cycles: 00, 06, 12, 18 UTC - Days: 1-8  
-**GWAM** - DWD-WAM model (global & not Mediterranean) - Resolution: 0.25 deg - Cycles: 00, 12 UTC - Days: 1-8   
-**EWAM** - DWD-WAM model (Mediterranean and European waters) - Resolution 0.05 x 0.1 deg - Cycles: 00, 12 UTC - days 1-4  
+**WW3** - NOAA-WW3 model (global without Mediterranean Sea) - Resolution: 0.5 deg - Cycles: 00, 06, 12, 18 UTC - Days: 1-8  
+**GWAM** - DWD-WAM model (global & including Mediterranean Sea) - Resolution: 0.25 deg - Cycles: 00, 12 UTC - Days: 1-8   
+**EWAM** - DWD-WAM model (European waters and Mediterranean Sea) - Resolution 0.05 x 0.1 deg - Cycles: 00, 12 UTC - days 1-4  
 ***
 
 # Functions in Detail
