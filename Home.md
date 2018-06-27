@@ -13,3 +13,6 @@ Feel free to add any user tips and usage comments in the help page. Editing is o
 
     Current development road map can be found at this link
 
+## Help
+* [User Manual](https://github.com/opengribs/XyGrib/wiki/XyGrib-User-Manual)
+
