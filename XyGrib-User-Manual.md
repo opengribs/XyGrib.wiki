@@ -46,15 +46,15 @@ It is possible to set either to "None" if only atmospheric or only wave data is 
 
 ## File
 
-* Open (ctrl+O)
-* Close (ctrl+W)
-* New instance (ctrl+shift+N) If the first instance is not in full screen, the new instance is slightly shifted
-* Download GRIB file (ctrl+D) for the defined zone. This open a window were you can choose the model and the variables you want. The size is limited to 50 MB (estimation based on the size of the defined zone). The real size of downloaded file is generaly smaller
-* GRIB server status (ctrl+R)
-* File information (ctrl+I) Describe the details (date and content) of the open grib file
-* Create animation (ctrl+A)
-* Save current image (ctrl+S)
-* Quit (ctrl+Q)
+* **Open** (ctrl+O)
+* **Close** (ctrl+W)
+* **New instance** (ctrl+shift+N) If the first instance is not in full screen, the new instance is slightly shifted
+* **Download GRIB file** (ctrl+D) for the defined zone. This open a window were you can choose the model and the variables you want. The size is limited to 50 MB (estimation based on the size of the defined zone). The real size of downloaded file is generaly smaller
+* **GRIB server status** (ctrl+R)
+* **File information** (ctrl+I) Describe the details (date and content) of the open grib file
+* **Create animation** (ctrl+A)
+* **Save current image** (ctrl+S)
+* **Quit** (ctrl+Q)
 
 ## Weather Map
 
