@@ -73,18 +73,18 @@ It is possible to set either to "None" if only atmospheric or only wave data is 
 
 ## Atmospheric Global Models
 
-### **GFS** - NOAA-GFS model 
+### GFS - NOAA-GFS model 
 
-### **ICON** - DWD-ICON-GLOBAL model
+### ICON - DWD-ICON-GLOBAL model
 
-### **Arpege** - MeteoFrance-Arpege model
+### Arpege - MeteoFrance-Arpege model
 
 ## Wave Models
 
-### **WW3** - NOAA-WW3 model
+### WW3 - NOAA-WW3 model
 
-### **GWAM** - DWD-WAM model
+### GWAM - DWD-WAM model
 
-### **EWAM** - DWD-WAM model
+### EWAM - DWD-WAM model
 
 ***
