@@ -51,7 +51,7 @@ It is possible to set either to "None" if only atmospheric or only wave data is 
 * **New instance** (ctrl+shift+N) If the first instance is not in full screen, the new instance is slightly shifted.
 * **Download GRIB file** (ctrl+D) for the defined zone. This open a window were you can choose the model and the variables you want. The size is limited to 50 MB (estimation based on the size of the defined zone). The real size of downloaded file is generaly smaller.
 * **GRIB server status** (ctrl+R) Allow you to know date and time of data available on the server.
-* **File information** (ctrl+I) Describe the details (date and content) of the open grib file.
+* **File information** (ctrl+I) Describe the details (date and content) of the open GRIB file.
 * **Create animation** (ctrl+A) with all the data stored in the GRIB file, one image for each time available. You can then save them in a local folder and if you wish make a little video using for instance ffmpeg.
 * **Save current image** (ctrl+S)
 * **Quit** (ctrl+Q)
