@@ -1,9 +1,11 @@
 # Welcome to the XyGrib wiki!
 
 ## Help Pages
-* [User Manual](https://github.com/opengribs/XyGrib/wiki/XyGrib-User-Manual)
+* [Quick Start](Quick-Start)
 
-* [FAQ](https://github.com/opengribs/XyGrib/wiki/XyGrib-FAQ)
+* [User Manual](XyGrib-User-Manual)
+
+* [FAQ](XyGrib-FAQ)
 
 Contributors are needed to assist in writing help content in any language.
 
