@@ -117,7 +117,7 @@ The grib will download, request to be saved and will finally open.
 
 ![Altitude choices tab](https://opengribs.org/images/wiki/quickstart_22.jpg)
 
-The altitude tab is shown above and the wave tab is shown below. *Please note that the grib server may take several minutes to prepare requests with altitude data*.
+The altitude tab is shown above and the wave tab is shown below. **Please note that the grib server may take several minutes to prepare requests with altitude data**.
 
 ![Wave choices tab](https://opengribs.org/images/wiki/quickstart_23.jpg)
 
