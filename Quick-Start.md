@@ -1,7 +1,7 @@
 ## Download and Install
 Installation packages for your system can be found in the [Releases Section](https://github.com/opengribs/XyGrib/releases) for XyGrib on Github
 
-For installation help please see the Installation Help page...
+For installation help please see the Installer Framework page.
 
 ## Setting some options
 Open the "Options->Units menu selection.
