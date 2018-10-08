@@ -5,7 +5,8 @@ This is a very general layout of what we are planning to do. For sure things wil
 * Interfacing from the XyGrib client to a new "on the fly" Grib server providing all Grib version 2 files for three global models GFS, ICON & Arpege. Three wave models included are NCEP-WW3 (dropping FNMOC), DWD-GWAM & DWD-EWAM (Med & Europe).
 
 ### Longer term
-* Adding several regional models to the new grib server. NAM and ICON-EU for sure and perhaps more including Harmonie, Arome & DWD-COSMO
+* Adding several wide-area regional models to the new grib server. NAM, Arpege 0.1° and ICON-EU for sure and perhaps more.
+* Second (and perhaps third) Grib slot to enable loading more than one grib file and to support comparisons.
 * Facility to interactively overlay "weather fax" type charts and sat images
 
 ### Even longer term
