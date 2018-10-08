@@ -1,9 +1,21 @@
+## Download and Install
+Installation packages for your system can be found in the [Releases Section](https://github.com/opengribs/XyGrib/releases) for XyGrib on Github
+
+For installation help please see the Installation Help page...
+
+## Setting some options
+Open the "Options->Units menu selection.
 
 ![Setting Options](https://opengribs.org/images/wiki/quickstart_01.jpg)
 
-![](https://opengribs.org/images/wiki/quickstart_02.jpg)
+This brings up the Units Dialog. in the Units Dialog set the settings appropriate for you.
+Choose local time (which is taken from the computer system) or UTC or an appropriate time zone.
 
-![](https://opengribs.org/images/wiki/quickstart_03.jpg)
+![Units Dialog](https://opengribs.org/images/wiki/quickstart_02.jpg) 
+
+## Opening an existing Grib file
+![Open a Grib file](https://opengribs.org/images/wiki/quickstart_03.jpg)
+
 
 ![](https://opengribs.org/images/wiki/quickstart_04.jpg)
 
