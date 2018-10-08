@@ -1,6 +1,12 @@
-# Starting XyGrib and Command Line Options
+# XyGrib Quick Start
 
-## Command Line Options
+Go to the [Quick Start page](Quick-Start)
+
+# User Manual
+
+## Starting XyGrib and Command Line Options
+
+### Command Line Options
 
 > ```XyGrib [-Ini:\<key>=\<value>] [-n] [-sw] [\<filename>]```
 
@@ -13,9 +19,9 @@ Valid Ini file keys include:
 * appLanguage, value is one of: ``` ar, cz, de, es, fi, fr, gr, he, it, nl, pl, pt, ru, e``` (default)
 * showDarkSkin, value is one of: ```true, false```
 
-# Basic Usage
+## Basic Usage
 
-## Navigating around the map
+### Navigating around the map
 
 * ```Click Left``` mouse button to drag out a selection area. 
 
@@ -26,25 +32,25 @@ Valid Ini file keys include:
 
 * ```Control-Left``` mouse button lets you pan around the map. On a Mac this is ```Command-Left```.
 
-## Using the new GRIB download facility
+### Using the new GRIB download facility
 XyGrib now downloads GRIB files on the fly from a new server run by openGribs.org.
 
 There is a choice of 3 Global models for atmospheric data and a separate choice of 3 wave models.
 It is possible to set either to "None" if only atmospheric or only wave data is needed.  
 [Dialog image to appear here]
-### Atmospheric Global Models
+#### Atmospheric Global Models
 **GFS** - NOAA-GFS model - Resolutions: 0.25, 0.5, 1.0 deg - Cycles: 00, 06, 12, 18 UTC - Days: 1-10  
 **ICON** - DWD-ICON-GLOBAL model - Resolution: 0.25 deg - Cycles: 00, 12 UTC - Days: 1-8  
 **Arpege** - MeteoFrance-Arpege model - Resolution: 0.5 deg - Cycles: 00, 12 UTC - Days: 1-4
-### Wave Models
+#### Wave Models
 **WW3** - NOAA-WW3 model (global without Mediterranean Sea) - Resolution: 0.5 deg - Cycles: 00, 06, 12, 18 UTC - Days: 1-8  
 **GWAM** - DWD-WAM model (global & including Mediterranean Sea) - Resolution: 0.25 deg - Cycles: 00, 12 UTC - Days: 1-8   
 **EWAM** - DWD-WAM model (European waters and Mediterranean Sea) - Resolution 0.05 x 0.1 deg - Cycles: 00, 12 UTC - days 1-4  
 ***
 
-# Functions in Detail
+## Functions in Detail
 
-## File
+### File
 
 * **Open** (ctrl+O) a GRIB file stored in a local folder.
 * **Close** (ctrl+W) the GRIB file you are looking at.
@@ -56,35 +62,35 @@ It is possible to set either to "None" if only atmospheric or only wave data is 
 * **Save current image** (ctrl+S)
 * **Quit** (ctrl+Q)
 
-## Weather Map
+### Weather Map
 
-## Altitude
+### Altitude
 
-## Isolines
+### Isolines
 
-## Sea
+### Sea
 
-## Earth
+### Earth
 
-## Options
+### Options
 
 ***
-# Variables used from the different models
+## Variables used from the different models
 
-## Atmospheric Global Models
+### Atmospheric Global Models
 
-### GFS - NOAA-GFS model 
+#### GFS - NOAA-GFS model 
 
-### ICON - DWD-ICON-GLOBAL model
+#### ICON - DWD-ICON-GLOBAL model
 
-### Arpege - MeteoFrance-Arpege model
+#### Arpege - MeteoFrance-Arpege model
 
-## Wave Models
+### Wave Models
 
-### WW3 - NOAA-WW3 model
+#### WW3 - NOAA-WW3 model
 
-### GWAM - DWD-WAM model
+#### GWAM - DWD-WAM model
 
-### EWAM - DWD-WAM model
+#### EWAM - DWD-WAM model
 
 ***
