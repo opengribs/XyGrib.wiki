@@ -24,15 +24,29 @@ XyGrib with an OpenSkiron.org Grib file of 4km resolution for Plymouth
 
 ![XyGrib displaying a Grib file](https://opengribs.org/images/wiki/quickstart_04.jpg)
 
-![](https://opengribs.org/images/wiki/quickstart_05.jpg)
+## To change the forecast time
+To scroll through or set the forecast time you can use the Date/Time selector or use the two blue arrows directly to the right of the selector.
 
-![](https://opengribs.org/images/wiki/quickstart_06.jpg)
+![Date-Time selector](https://opengribs.org/images/wiki/quickstart_06.jpg)
 
-![](https://opengribs.org/images/wiki/quickstart_07.jpg)
+Alternately, you can drag the time indicator at the bottom of the window.
 
-![](https://opengribs.org/images/wiki/quickstart_08.jpg)
+![Time indicator bar](https://opengribs.org/images/wiki/quickstart_07.jpg)
 
-![](https://opengribs.org/images/wiki/quickstart_09.jpg)
+## Setting the characteristics of the atmospheric data display
+The overlay colors, arrows, numbers that are displayed can be controlled in the “Weather Map” menu.
+
+More options exist in the “Weather Map -> Options menu”
+
+![Weather display options menu](https://opengribs.org/images/wiki/quickstart_08.jpg)
+
+## Setting the characteristics of the sea data display
+Sea overlay colors and wave arrows are found in the “Sea” menu and sub-menus.
+
+Display of currents is also found in this section.
+
+![Sea display options menu](https://opengribs.org/images/wiki/quickstart_09.jpg)
+
 
 ![](https://opengribs.org/images/wiki/quickstart_10.jpg)
 
