@@ -14,10 +14,15 @@ Choose local time (which is taken from the computer system) or UTC or an appropr
 ![Units Dialog](https://opengribs.org/images/wiki/quickstart_02.jpg) 
 
 ## Opening an existing Grib file
+Use the “File->Open” menu option or use the "File Open icon", second on the left of the toolbar
+Once the grib file is opened the program may zoom to the file coverage (set or unset this action in “Earth” menu).
+You can go to the Grib area by clicking on the 3rd magnifying glass or by pressing  Ctrl-z.
+
 ![Open a Grib file](https://opengribs.org/images/wiki/quickstart_03.jpg)
 
+XyGrib with an OpenSkiron.org Grib file of 4km resolution for Plymouth
 
-![](https://opengribs.org/images/wiki/quickstart_04.jpg)
+![XyGrib displaying a Grib file](https://opengribs.org/images/wiki/quickstart_04.jpg)
 
 ![](https://opengribs.org/images/wiki/quickstart_05.jpg)
 
