@@ -47,28 +47,67 @@ Display of currents is also found in this section.
 
 ![Sea display options menu](https://opengribs.org/images/wiki/quickstart_09.jpg)
 
+## Opening a Meteotable for a point
 
-![](https://opengribs.org/images/wiki/quickstart_10.jpg)
+Simply right-click at any point in the map and the Meteotable will open
 
-![](https://opengribs.org/images/wiki/quickstart_11.jpg)
+![Opening a Meteotable](https://opengribs.org/images/wiki/quickstart_10.jpg)
 
-![](https://opengribs.org/images/wiki/quickstart_12.jpg)
+In the resulting meteotable use the options button to organize what you wish to display including waves and currents. You might wish to set 100% clouds as 'dark'.
 
-![](https://opengribs.org/images/wiki/quickstart_13.jpg)
+![Meteotable](https://opengribs.org/images/wiki/quickstart_11.jpg)
 
-![](https://opengribs.org/images/wiki/quickstart_14.jpg)
+## Setting isoline characteristics
 
-![](https://opengribs.org/images/wiki/quickstart_15.jpg)
+The "Isolines" menu can be used to set which isolines are displayed and it is possible to change settings for isolines.
 
-![](https://opengribs.org/images/wiki/quickstart_16.jpg)
+The following image shows isobars set to 2 mb spacing with labels.
+
+![Isobar display](https://opengribs.org/images/wiki/quickstart_12.jpg)
+
+## Setting map resolution and adding high resolution maps
+
+Map resolution can be selected from the "Earth->Map Quality" menu selection.
+
+If the optional high resolution maps have not been installed resolutions 4 and 5 will not be available.
+
+![Selecting Map Resolution](https://opengribs.org/images/wiki/quickstart_13.jpg)
+
+To add high resolution maps use the XyGrib Maintenance Tool which can be started from the help menu or alternately from your system Start/Launch or whatever system/
+
+![Starting the maintenance tool](https://opengribs.org/images/wiki/quickstart_14.jpg)
+
+In the maintenance tool select Add/Remove components...
+
+![Add or remove](https://opengribs.org/images/wiki/quickstart_15.jpg)
+
+... and then select the optional high resolution maps for download and installation
+
+![Select optional maps](https://opengribs.org/images/wiki/quickstart_16.jpg)
+
+After installation of maps finishes, restart XyGrib and then resolutions 4 and 5 will be available. Resulting details of coastlines can be seen
 
 ![](https://opengribs.org/images/wiki/quickstart_17.jpg)
 
-![](https://opengribs.org/images/wiki/quickstart_18.jpg)
+## Setting and keeping Points of Interest
 
-![](https://opengribs.org/images/wiki/quickstart_19.jpg)
+Points of interest provide a hot spot for opening a meteotable that details weather on a timeline for that point.
 
-![](https://opengribs.org/images/wiki/quickstart_20.jpg)
+![Creating a point of interest](https://opengribs.org/images/wiki/quickstart_18.jpg)
+
+To create a point of interest right click on the map and this dialog will open. In it you can set a name for the point of interest and also manually set the exact geographic coordinates.  
+
+![Editing a point of interes](https://opengribs.org/images/wiki/quickstart_19.jpg)
+
+Points of interest can be turned on or off via the “Earth” menu selection. They can also be edited by right clicking on them. Points of interest are saved automatically and will reappear on future use of XyGrib
+
+![A point of interest](https://opengribs.org/images/wiki/quickstart_20.jpg)
+
+
+## Internal download of Grib files from the openGrib's Grib Server
+
+If you wish to view the forecast from global models you can use the internal download facility in XyGrib.
+First set select your requested area on the map by dragging the cursor. Then to get the download dialog click the globe in the toolbar or go to the “File->Download GRIB” menu.
 
 ![](https://opengribs.org/images/wiki/quickstart_21.jpg)
 
