@@ -109,23 +109,43 @@ Points of interest can be turned on or off via the “Earth” menu selection. T
 If you wish to view the forecast from global models you can use the internal download facility in XyGrib.
 First set select your requested area on the map by dragging the cursor. Then to get the download dialog click the globe in the toolbar or go to the “File->Download GRIB” menu.
 
-![](https://opengribs.org/images/wiki/quickstart_21.jpg)
+![Grib download dialog](https://opengribs.org/images/wiki/quickstart_21.jpg)
 
-![](https://opengribs.org/images/wiki/quickstart_22.jpg)
+The choice of models and parameters is set on the dialog. Note that there is a tab for surface atmospheric data, a tab for altitude data and a tab for wave data.
 
-![](https://opengribs.org/images/wiki/quickstart_23.jpg)
+The grib will download, request to be saved and will finally open.
 
-![](https://opengribs.org/images/wiki/quickstart_24.jpg)
+![Altitude choices tab](https://opengribs.org/images/wiki/quickstart_22.jpg)
 
-![](https://opengribs.org/images/wiki/quickstart_25.jpg)
+The altitude tab is shown above and the wave tab is shown below
 
-![](https://opengribs.org/images/wiki/quickstart_26.jpg)
+![Wave choices tab](https://opengribs.org/images/wiki/quickstart_23.jpg)
 
-![](https://opengribs.org/images/wiki/quickstart_27.jpg)
+## Weather Data Board
 
-![](https://opengribs.org/images/wiki/quickstart_28.jpg)
+The weather data board on the left of the application window shows the meteorological values of each parameter at the cursor location
 
-![](https://opengribs.org/images/wiki/quickstart_29.jpg)
+![Weather Data Board](https://opengribs.org/images/wiki/quickstart_24.jpg)
+
+## Creating Skew-T Diagrams
+
+Altitude thermodynamic profile and stability can be shown by creating Skew-T diagrams for any point in the forecast area. This is conditional on having downloaded sufficient altitude data. (The altitude tab includes a selection box for Skew-T which will automatically include required data in the downloaded Grib file)
+
+To start, right click on the desired point with the desired time set and choose Skew-T Diagram.
+
+![Creating a Skew-T Diagram](https://opengribs.org/images/wiki/quickstart_27.jpg)
+
+Below is the resulting window with the Skew-T diagram. There is a save button to save as an image. Calculations and data can also be exported to a spreadsheet file
+
+![Skew-T Window](https://opengribs.org/images/wiki/quickstart_28.jpg)
+
+## Creating Animations and Series of Images
+
+Animations of loaded Grib data in the current display settings can be created by clicking on the rocket icon in the toolbar or by selecting "File->Create Animation" in the menu.
+
+The resulting dialog can replay the animation at adjustable speeds and the series of images can be saved by hitting the save button. This is useful for publishing visualizations.
+
+![Animation Window](https://opengribs.org/images/wiki/quickstart_29.jpg)
 
 
 
