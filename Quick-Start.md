@@ -1,5 +1,5 @@
 
-![](https://opengribs.org/images/wiki/quickstart_01.jpg)
+![Setting Options](https://opengribs.org/images/wiki/quickstart_01.jpg)
 
 ![](https://opengribs.org/images/wiki/quickstart_02.jpg)
 
