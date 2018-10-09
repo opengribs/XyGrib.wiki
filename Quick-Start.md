@@ -13,6 +13,8 @@ Choose local time (which is taken from the computer system) or UTC or an appropr
 
 ![Units Dialog](https://opengribs.org/images/wiki/quickstart_02.jpg) 
 
+***
+
 ## Opening an existing Grib file
 Use the “File->Open” menu option or use the "File Open icon", second on the left of the toolbar
 Once the grib file is opened the program may zoom to the file coverage (set or unset this action in “Earth” menu).
@@ -24,6 +26,8 @@ XyGrib with an OpenSkiron.org Grib file of 4km resolution for Plymouth
 
 ![XyGrib displaying a Grib file](https://opengribs.org/images/wiki/quickstart_04.jpg)
 
+***
+
 ## To change the forecast time
 To scroll through or set the forecast time you can use the Date/Time selector or use the two blue arrows directly to the right of the selector.
 
@@ -33,6 +37,8 @@ Alternately, you can drag the time indicator at the bottom of the window.
 
 ![Time indicator bar](https://opengribs.org/images/wiki/quickstart_07.jpg)
 
+***
+
 ## Setting the characteristics of the atmospheric data display
 The overlay colors, arrows, numbers that are displayed can be controlled in the “Weather Map” menu.
 
@@ -40,12 +46,16 @@ More options exist in the “Weather Map -> Options menu”
 
 ![Weather display options menu](https://opengribs.org/images/wiki/quickstart_08.jpg)
 
+***
+
 ## Setting the characteristics of the sea data display
 Sea overlay colors and wave arrows are found in the “Sea” menu and sub-menus.
 
 Display of currents is also found in this section.
 
 ![Sea display options menu](https://opengribs.org/images/wiki/quickstart_09.jpg)
+
+***
 
 ## Opening a Meteotable for a point
 
@@ -57,6 +67,8 @@ In the resulting meteotable use the options button to organize what you wish to 
 
 ![Meteotable](https://opengribs.org/images/wiki/quickstart_11.jpg)
 
+***
+
 ## Setting isoline characteristics
 
 The "Isolines" menu can be used to set which isolines are displayed and it is possible to change settings for isolines.
@@ -64,6 +76,8 @@ The "Isolines" menu can be used to set which isolines are displayed and it is po
 The following image shows isobars set to 2 mb spacing with labels.
 
 ![Isobar display](https://opengribs.org/images/wiki/quickstart_12.jpg)
+
+***
 
 ## Setting map resolution and adding high resolution maps
 
@@ -89,6 +103,8 @@ After installation of maps finishes, restart XyGrib and then resolutions 4 and 5
 
 ![](https://opengribs.org/images/wiki/quickstart_17.jpg)
 
+***
+
 ## Setting and keeping Points of Interest
 
 Points of interest provide a hot spot for opening a meteotable that details weather on a timeline for that point.
@@ -103,6 +119,7 @@ Points of interest can be turned on or off via the “Earth” menu selection. T
 
 ![A point of interest](https://opengribs.org/images/wiki/quickstart_20.jpg)
 
+***
 
 ## Internal download of Grib files from the openGrib's Grib Server
 
@@ -121,11 +138,15 @@ The altitude tab is shown above and the wave tab is shown below. **Please note t
 
 ![Wave choices tab](https://opengribs.org/images/wiki/quickstart_23.jpg)
 
+***
+
 ## Weather Data Board
 
 The weather data board on the left of the application window shows the meteorological values of each parameter at the cursor location
 
 ![Weather Data Board](https://opengribs.org/images/wiki/quickstart_24.jpg)
+
+***
 
 ## Creating Skew-T Diagrams
 
@@ -138,6 +159,8 @@ To start, right click on the desired point with the desired time set and choose 
 Below is the resulting window with the Skew-T diagram. There is a save button to save as an image. Calculations and data can also be exported to a spreadsheet file
 
 ![Skew-T Window](https://opengribs.org/images/wiki/quickstart_28.jpg)
+
+***
 
 ## Creating Animations and Series of Images
 
