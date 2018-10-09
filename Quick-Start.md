@@ -3,6 +3,8 @@ Installation packages for your system can be found in the [Releases Section](htt
 
 For installation help please see the [Installer Framework page](Installer-Framework).
 
+***
+
 ## Setting some options
 Open the "Options->Units menu selection.
 
