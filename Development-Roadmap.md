@@ -8,6 +8,7 @@ This is a very general layout of what we are planning to do. For sure things wil
 * Adding several wide-area regional models to the new grib server. NAM, Arpege 0.1° and ICON-EU for sure and perhaps more.
 * Second (and perhaps third) Grib slot to enable loading more than one grib file and to support comparisons.
 * Facility to interactively overlay "weather fax" type charts and sat images
+* Add more altitude features such as showing convergence/divergence, vorticity and Q-Vectors. 
 
 ### Even longer term
 * Create free and open versions for Android and Ios
