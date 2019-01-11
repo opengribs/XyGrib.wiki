@@ -1,5 +1,6 @@
 This is a place holder for FAQ page/pages.
 Contributors are invited to assist in introducing content to this page.
+Do not hesitate to check also the Forum, you may find answers or if not ask your question : https://opengribs.org/en/support-forum
 ***
 * Why am I getting empty Grib files when requesting WW3 data in the Mediterranean?
 > Answer: The NCEP-WW3 model does not cover the Mediterranean with data. It's grid does cover the area so expect to get empty WW3 Gribs in the Med. 
