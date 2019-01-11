@@ -61,9 +61,9 @@ openSUSE (2)
 * Install
 
       cmake -DCMAKE_INSTALL_PREFIX=/wherever ..
-      ( as it do not respect rules of most linux distro suggestion is :
-      cmake -DCMAKE_INSTALL_PREFIX=/opt .. )
       sudo make install
+* Debian/Ubuntu packages (1 for the app, 1 for supplementary maps)
+      dpkg-buildpackages -b
 
 ### MacOS
 
