@@ -63,6 +63,7 @@ openSUSE (2)
       cmake -DCMAKE_INSTALL_PREFIX=/wherever ..
       sudo make install
 * Debian/Ubuntu packages (1 for the app, 1 for supplementary maps)
+
       dpkg-buildpackages -b
 
 ### MacOS
