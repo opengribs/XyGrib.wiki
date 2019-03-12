@@ -30,6 +30,25 @@ XyGrib with an OpenSkiron.org Grib file of 4km resolution for Plymouth
 
 ***
 
+## Internal download of Grib files from the openGrib's Grib Server
+
+If you wish to view the forecast from global models you can use the internal download facility in XyGrib.
+First set select your requested area on the map by dragging the cursor. Then to get the download dialog click the globe in the toolbar or go to the “File->Download GRIB” menu.
+
+![Grib download dialog](https://opengribs.org/images/wiki/quickstart_21.jpg)
+
+The choice of models and parameters is set on the dialog. Note that there is a tab for surface atmospheric data, a tab for altitude data and a tab for wave data.
+
+The grib will download, request to be saved and will finally open.
+
+![Altitude choices tab](https://opengribs.org/images/wiki/quickstart_22.jpg)
+
+The altitude tab is shown above and the wave tab is shown below. **Please note that the grib server may take several minutes to prepare requests with altitude data**.
+
+![Wave choices tab](https://opengribs.org/images/wiki/quickstart_23.jpg)
+
+***
+
 ## To change the forecast time
 To scroll through or set the forecast time you can use the Date/Time selector or use the two blue arrows directly to the right of the selector.
 
@@ -120,25 +139,6 @@ To create a point of interest right click on the map and this dialog will open. 
 Points of interest can be turned on or off via the “Earth” menu selection. They can also be edited by right clicking on them. Points of interest are saved automatically and will reappear on future use of XyGrib
 
 ![A point of interest](https://opengribs.org/images/wiki/quickstart_20.jpg)
-
-***
-
-## Internal download of Grib files from the openGrib's Grib Server
-
-If you wish to view the forecast from global models you can use the internal download facility in XyGrib.
-First set select your requested area on the map by dragging the cursor. Then to get the download dialog click the globe in the toolbar or go to the “File->Download GRIB” menu.
-
-![Grib download dialog](https://opengribs.org/images/wiki/quickstart_21.jpg)
-
-The choice of models and parameters is set on the dialog. Note that there is a tab for surface atmospheric data, a tab for altitude data and a tab for wave data.
-
-The grib will download, request to be saved and will finally open.
-
-![Altitude choices tab](https://opengribs.org/images/wiki/quickstart_22.jpg)
-
-The altitude tab is shown above and the wave tab is shown below. **Please note that the grib server may take several minutes to prepare requests with altitude data**.
-
-![Wave choices tab](https://opengribs.org/images/wiki/quickstart_23.jpg)
 
 ***
 
