@@ -32,6 +32,8 @@ Valid Ini file keys include:
 
 * ```Control-Left``` mouse button lets you pan around the map. On a Mac this is ```Command-Left```.
 
+* ```Page-up``` / ```Page-down``` shifts one time unit in the future or back. 
+
 ### Using the new GRIB download facility
 XyGrib now downloads GRIB files on the fly from a new server run by openGribs.org.
 
